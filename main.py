@@ -1,6 +1,7 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
+import models  # noqa: F401
 from database import Base, engine
 
 app = FastAPI(title="Short Question Backend")
